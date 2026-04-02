@@ -1,0 +1,35 @@
+{
+  "name": "@ixo/slack",
+  "version": "1.0.0",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "devDependencies": {
+    "@ixo/eslint-config": "workspace:*",
+    "@ixo/typescript-config": "workspace:*",
+    "@ixo/vitest-config": "workspace:*",
+    "@slack/web-api": "^7.12.0",
+    "@types/node": "^22.10.5",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "@ixo/logger": "workspace:*",
+    "@slack/bolt": "^4.6.0",
+    "@tryfabric/mack": "^1.2.1",
+    "slackify-markdown": "5.0.0"
+  }
+}

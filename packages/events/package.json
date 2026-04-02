@@ -1,0 +1,47 @@
+{
+  "name": "@ixo/oracles-events",
+  "version": "1.0.4",
+  "description": "Events for QiForge",
+  "private": false,
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "module": "./dist/server.js",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm run build"
+  },
+  "exports": {
+    ".": {
+      "require": "./dist/server.js",
+      "import": "./dist/server.js",
+      "types": "./dist/server.d.ts"
+    },
+    "./server": {
+      "require": "./dist/server.js",
+      "import": "./dist/server.js",
+      "types": "./dist/server.d.ts"
+    },
+    "./types": {
+      "types": "./dist/types/index.d.ts",
+      "require": "./dist/types/index.js",
+      "import": "./dist/types/index.js"
+    }
+  },
+  "devDependencies": {
+    "@ixo/eslint-config": "workspace:*",
+    "@ixo/typescript-config": "workspace:*",
+    "@ixo/vitest-config": "workspace:*",
+    "socket.io": "4.8.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "eventemitter2": "6.4.9"
+  }
+}

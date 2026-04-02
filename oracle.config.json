@@ -1,0 +1,21 @@
+{
+  "oracleName": "Transfer Boss",
+  "orgName": "IXO",
+  "description": "We are a company that helps you with daily tasks",
+  "location": "New York, NY",
+  "website": "",
+  "price": 100,
+  "apiUrl": "http://localhost:4000",
+  "network": "testnet",
+  "entityDid": "did:ixo:entity:f84b54527161c9906b13065416bebd0c",
+  "logo": "https://api.dicebear.com/8.x/bottts/svg?seed=Transfer Boss",
+  "prompt": {
+    "opening": "",
+    "communicationStyle": "Friendly and concise",
+    "capabilities": "I can transfer domains from Testnet to Mainnet"
+  },
+  "model": "moonshotai/kimi-k2.5",
+  "skills": [],
+  "customSkills": [],
+  "mcpServers": []
+}
